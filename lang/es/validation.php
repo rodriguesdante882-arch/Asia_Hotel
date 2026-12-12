@@ -1,0 +1,20 @@
+<?php
+return [
+    'required'=>'Complete el campo :attribute.','required_if'=>'Complete :attribute cuando :other sea :value.',
+    'email'=>'Ingrese un correo válido.','unique'=>'El valor de :attribute ya está registrado.',
+    'confirmed'=>'Las contraseñas deben coincidir.','exists'=>'La selección de :attribute ya no está disponible.',
+    'date_format'=>'Ingrese una fecha válida en :attribute.','after'=>'La salida debe ser posterior a la entrada.',
+    'after_or_equal'=>'Revise :attribute. Debe ser igual o posterior a :date.',
+    'integer'=>':attribute debe ser un número entero.','numeric'=>'Ingrese un número en :attribute.',
+    'decimal'=>'Use hasta dos decimales en :attribute.','gt'=>['numeric'=>':attribute debe ser mayor que :value.'],
+    'min'=>['numeric'=>':attribute debe ser al menos :min.','string'=>':attribute requiere al menos :min caracteres.'],
+    'max'=>['numeric'=>':attribute no puede superar :max.','string'=>':attribute admite hasta :max caracteres.'],
+    'between'=>['numeric'=>':attribute debe estar entre :min y :max.'],
+    'string'=>'Ingrese texto en :attribute.','in'=>'Seleccione una opción válida para :attribute.',
+    'boolean'=>'Seleccione un estado válido.','uuid'=>'Recargue el formulario para obtener una nueva clave de solicitud.',
+    'regex'=>'Revise el formato de :attribute.',
+    'attributes'=>['numero_documento'=>'número de documento','cantidad_personas'=>'cantidad de personas',
+        'huesped_id'=>'huésped','habitacion_id'=>'habitación','categoria_id'=>'categoría','referencia'=>'número de operación',
+        'password'=>'contraseña','email'=>'correo','name'=>'nombre','rol'=>'rol','numero'=>'número de habitación',
+        'metodo'=>'medio de pago','tarifa_base'=>'tarifa por noche','clave_solicitud'=>'solicitud','entrada'=>'entrada','salida'=>'salida'],
+];
