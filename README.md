@@ -1,4 +1,4 @@
-# Instalación y ejecución en local
+# Asia Hotel · Instalación y ejecución en local
 
 Sigue estos pasos para instalar y ejecutar este proyecto en tu computadora (usando XAMPP, Laragon o similar).
 
@@ -6,34 +6,34 @@ Sigue estos pasos para instalar y ejecutar este proyecto en tu computadora (usan
 Clona este repositorio o descárgalo en formato ZIP y extráelo en tu carpeta de proyectos.
 
 ## 2. Importar la base de datos
-El archivo de la base de datos se encuentra incluido dentro de la carpeta **`database/`** de este proyecto.
+El archivo de la base de datos (`.sql`) se encuentra incluido dentro de la carpeta **`database/`** de este proyecto.
 
 1. Abre **phpMyAdmin** en tu navegador.
-2. Crea una base de datos nueva (por ejemplo: `nombre_base_datos`).
+2. Crea una base de datos nueva llamada `bd_asia_hotel` (con cotejamiento `utf8mb4_unicode_ci`).
 3. Entra a esa base de datos, ve a la pestaña **Importar**, selecciona el archivo `.sql` ubicado dentro de la carpeta `database/` y haz clic en **Continuar**.
 
 ## 3. Instalar dependencias y configurar entorno
-Abre una terminal dentro de la carpeta principal del proyecto y ejecuta:
+Abre una terminal (CMD o PowerShell) dentro de la carpeta principal del proyecto y ejecuta:
 
 ```bash
 composer install
-cp .env.example .env
+copy .env.example .env
 php artisan key:generate
 ```
 
-*(Si el proyecto utiliza Node/Vite para los estilos, ejecuta también `npm install` y `npm run build`).*
+*(Los estilos y scripts ya están incluidos en `public/assets`, por lo que no necesitas ejecutar `npm install`).*
 
 ## 4. Conectar la base de datos
-Abre el archivo `.env` que se creó en la raíz del proyecto y modifica los datos de conexión según tu servidor local:
+Abre el archivo `.env` que se creó en la raíz del proyecto y verifica que los datos de conexión coincidan con tu servidor local:
 
 ```env
-DB_DATABASE=nombre_base_datos
+DB_DATABASE=bd_asia_hotel
 DB_USERNAME=root
 DB_PASSWORD=
 ```
 
 ## 5. Ejecutar el sistema
-Inicia el servidor local con el siguiente comando:
+Inicia el servidor local haciendo doble clic en **`INICIAR_HOTEL.bat`** o ejecutando en la terminal:
 
 ```bash
 php artisan serve
@@ -48,6 +48,6 @@ Para iniciar sesión en el sistema, utiliza cualquiera de los siguientes usuario
   * **Correo:** `administrador@asiahotel.pe`
   * **Contraseña:** `12345678`
 
-* **Usuario normal:**
+* **Recepcionista:**
   * **Correo:** `recepcionista@asiahotel.pe`
   * **Contraseña:** `12345678`
