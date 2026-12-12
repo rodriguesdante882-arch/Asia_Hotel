@@ -13,7 +13,7 @@ El archivo de la base de datos (`.sql`) se encuentra incluido dentro de la carpe
 3. Entra a esa base de datos, ve a la pestaña **Importar**, selecciona el archivo `.sql` ubicado dentro de la carpeta `database/` y haz clic en **Continuar**.
 
 ## 3. Instalar dependencias y configurar entorno
-Abre una terminal (CMD o PowerShell) dentro de la carpeta principal del proyecto y ejecuta:
+Abre una terminal (CMD o PowerShell) dentro de la carpeta principal del proyecto y ejecuta (vendor no está integrado):
 
 ```bash
 composer install
